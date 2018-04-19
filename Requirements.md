@@ -1,1 +1,22 @@
 # Membership System Requirements
+
+## Just a starting point
+Obviously, this is just a draft. But, sometimes, I think it's easier to work with an imperfect start than a blank page, so here I propose my imperfect start. :-)
+
+Some of these functions wouldn't be needed for a minimum-viabel project, but they could give us a roadmap of where we want to go.
+
+## Another thing
+I've never tried to write a spec document, but I found this wiki page that gave me a few ideas: https://en.wikipedia.org/wiki/Non-functional_requirement
+
+## Proposed core functions
+1. Maintain a list of makers who have signed up to use the space, and whether or not they have signed a liability release form or presented a library card
+2. Keep track of which makers have been trained or certified to use which equipment (ie, took laser cutter: class and has made N supervised cuts)
+3. Keep track of which makers (volunteers?) are also allowed to modify the training/certification and/or liabiity release status of other makers, and allow those makers to do so
+4. Replace paper-based sign in sheet on front table
+5. ?? Log usage of laser cutter and 3D printer to replace paper-based log sheets?
+
+## Proposed non-core requirements
+1. Keep a viable data backup in case system goes down
+1. ?? Perhaps also print (to PDF?) and/or export (to CSV) a nice, human-readable output of data for reporting purposes, to forward to library, etc?
+1. The user interface should meet accessibilithy standards
+1. Comply with WFPL policies on patron privacy, record/data retention, compliance with law enforcement subpeonas, etc (possible info: http://www.ala.org/advocacy/privacy/toolkit/policy); I'm thinking of PATRIOT act stuff here
