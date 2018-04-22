@@ -20,3 +20,8 @@ I've never tried to write a spec document, but I found this wiki page that gave 
 1. ?? Perhaps also print (to PDF?) and/or export (to CSV) a nice, human-readable output of data for reporting purposes, to forward to library, etc?
 1. The user interface should meet accessibilithy standards
 1. Comply with WFPL policies on patron privacy, record/data retention, compliance with law enforcement subpeonas, etc (possible info: http://www.ala.org/advocacy/privacy/toolkit/policy); I'm thinking of PATRIOT act stuff here
+
+## Technical Architecture
+1. Data Storage - Could a relational database using SQL be used? (Probably. SQLite, MySQL, or PostgreSQL are all great options.)
+2. User Interface(s) - A web-based application for use in desktop browsers?  Is this accessible within HATCH only or over the open Internet?
+3. Programming Language - What language should the team use to construct the app? Python, Ruby, Java, Go?
