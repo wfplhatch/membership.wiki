@@ -24,6 +24,7 @@ I've never tried to write a spec document, but I found this wiki page that gave 
     * WFPL privacy policy: http://www.watertownlib.org/197/Privacy-Policy
     * Minuteman Library Network: http://www.mln.lib.ma.us/about/privacy.htm
     * American Library Association: http://www.ala.org/advocacy/privacy/toolkit/policy
+1. Comply with any requirements necessary for outside parties to trust our data (ie, when applying for grants/etc, what do we need to do so that our records will be as trusted as a physical, written sign-in sheet with lots of people's handwriting? Is there anything special we need?)
 
 
 ## Technical Architecture
