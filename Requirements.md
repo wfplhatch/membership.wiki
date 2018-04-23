@@ -9,6 +9,7 @@ Some of these functions wouldn't be needed for a minimum-viabel project, but the
 I've never tried to write a spec document, but I found this wiki page that gave me a few ideas: https://en.wikipedia.org/wiki/Non-functional_requirement
 
 ## Proposed core functions
+1. Allow people to check in who have not yet become official makers / not had their library card verified? (This would be roughly equivalent to the sign-in sheet on the clipboard for people who don't want to become makers)
 1. Maintain a list of makers who have signed up to use the space, and whether or not they have signed a liability release form or presented a library card
 2. Keep track of which makers have been trained or certified to use which equipment (ie, took laser cutter: class and has made N supervised cuts)
 3. Keep track of which makers (volunteers?) are also allowed to modify the training/certification and/or liabiity release status of other makers, and allow those makers to do so
