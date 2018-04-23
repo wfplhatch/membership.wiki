@@ -30,4 +30,5 @@ I've never tried to write a spec document, but I found this wiki page that gave 
 ## Technical Architecture
 1. Data Storage - Could a relational database using SQL be used? (Probably. SQLite, MySQL, or PostgreSQL are all great options.)
 2. User Interface(s) - A web-based application for use in desktop browsers?  Is this accessible within HATCH only or over the open Internet?
+    * I think web interface is probably easiest so it's not tied to a physical machine. We could use a laptop if the dedicated tablet/whatever fails. We could host the website locally on a Raspberry Pi or use a cloud hosting service ---Brandon
 3. Programming Language - What language should the team use to construct the app? Python, Ruby, Java, Go, Angular5/TypeScript, *JS?
