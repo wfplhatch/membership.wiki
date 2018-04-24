@@ -10,15 +10,21 @@ I've never tried to write a spec document, but I found this wiki page that gave 
 
 ## Proposed core functions
 1. Allow people to check in who have not yet become official makers / not had their library card verified? (This would be roughly equivalent to the sign-in sheet on the clipboard for people who don't want to become makers)
+1. Present waiver and policy documents electronically, and have patrons sign them electronically every time they sign in to the space (per Liz)
+    * Optional but nice: Allow parents/guardians to sign waivers on behalf of multiple kids at once, instead of having to go through the process each time
+    * (Not sure what requirements there are for electronic acceptance of terms to be proven in court of law, if needed; we might want to check with Board of Trustees before we eliminate paper waivers)
+    * It'd nice if Liz/other authorized end users could add/delete/update these sorts of documents when things get revised in the future, and we may need to keep track of which version a particular patron agreed to on a particular date...
 1. Maintain a list of makers who have signed up to use the space, and whether or not they have signed a liability release form or presented a library card
 2. Keep track of which makers have been trained or certified to use which equipment (ie, took laser cutter: class and has made N supervised cuts)
 3. Keep track of which makers (volunteers?) are also allowed to modify the training/certification and/or liabiity release status of other makers, and allow those makers to do so
-4. Replace paper-based sign in sheet on front table
 5. ?? Log usage of laser cutter and 3D printer to replace paper-based log sheets?
 
 ## Proposed non-core requirements
+1. Cannot be fragile--Liz, Caitlin should be able to fix it if it breaks, even if the original developers have gotten hit by a bus or moved away/whatever
 1. Keep a viable data backup in case system goes down
-1. ?? Perhaps also print (to PDF?) and/or export (to CSV) a nice, human-readable output of data for reporting purposes, to forward to library, etc?
+1. Print (to PDF?) and/or export (to CSV) a nice, human-readable output of data for reporting purposes, to forward to library, etc?
+    * Liz wants something that will go into Excel
+1. User interface should be as simple as possible
 1. The user interface should meet accessibility standards
 1. Comply with WFPL policies on patron privacy, record/data retention, compliance with law enforcement subpeonas, etc. I'm thinking of PATRIOT act stuff here
     * WFPL privacy policy: http://www.watertownlib.org/197/Privacy-Policy
