@@ -19,7 +19,7 @@ I've never tried to write a spec document, but I found this wiki page that gave 
 ## Proposed non-core requirements
 1. Keep a viable data backup in case system goes down
 1. ?? Perhaps also print (to PDF?) and/or export (to CSV) a nice, human-readable output of data for reporting purposes, to forward to library, etc?
-1. The user interface should meet accessibilithy standards
+1. The user interface should meet accessibility standards
 1. Comply with WFPL policies on patron privacy, record/data retention, compliance with law enforcement subpeonas, etc. I'm thinking of PATRIOT act stuff here
     * WFPL privacy policy: http://www.watertownlib.org/197/Privacy-Policy
     * Minuteman Library Network: http://www.mln.lib.ma.us/about/privacy.htm
